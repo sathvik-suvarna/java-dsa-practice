@@ -1,5 +1,5 @@
 import java.util.HashSet;
-class DuplicatesUsingHashSet {
+class Duplicate {
     public boolean containsDuplicate(int[] nums) {
         HashSet<Integer> set=new HashSet<>();
         for(int x:nums){
